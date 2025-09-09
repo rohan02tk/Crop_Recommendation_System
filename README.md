@@ -1,0 +1,1 @@
+Designed and implemented a Machine Learning–based Crop Recommendation System using the Random Forest Classifier, integrated with a Tkinter-based GUI to predict the most suitable crop based on soil and environmental parameters (N, P, K, pH, rainfall, temperature, humidity), achieving high accuracy and enabling offline usability for farmers.
